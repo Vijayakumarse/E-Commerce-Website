@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="english">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>cart.html </title>
+
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+
+  <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css" integrity="sha384-AYmEC3Yw5cVb3ZcuHtOA93w35dYTsvhLPVnYs9eStHfGJvOvKxVfELGroGkvsg+p" crossorigin="anonymous"/>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+<!----NAVIGATION-->
+<nav class="navbar navbar-expand-lg navbar-light bg-light py-3 fixed-top">
+  <div class="container">
+    <img src="product/redstore.jpg" alt="">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span >  <i id="bar" class="fas fa-bars"></i>  </span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ml-auto">
+     
+        <li class="nav-item">
+          <a class="nav-link" href="project.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="shop.html">Shop</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="blog.html">Blog</a>
+        </li>
+
+
+        
+          <a class="nav-link" href="about us .html">About</a>
+        </li>
+
+
+        <li class="nav-item">
+          <a class="nav-link" href="contact us .html">Contact Us</a>
+        </li>
+
+        <li><a  class="nav-link"     href="login and register form.html">         <i class="fa fa-user"></i>       </a>
+          
+         <li><a  class="nav-link-active"     href="cart.html"> <i class="far fa-shopping-bag"> </i></a>
+        
+
+
+
+
+
+          </div>
+  </div>
+</nav>
+
+
+section id="Features">
+  <div class="container text-center mt-5 py-5">
+    <h2 class="col-lg-1">Shopping Cart </h2>
+    <hr class="col-lg-1" >
+    
+  </div>
+
+
+
+
+<section id="cart-container" class="container my-5">
+  <table width="100%">
+    <thead>
+      <tr>
+      
+      <td>Remove</td>
+      <td>Image</td>
+      <td>Product</td>
+      <td>Price</td>
+      <td>Quantity</td>
+      <td>Total</td>
+
+
+
+      </tr>
+    </thead>
+
+<tbody>
+  <tr>
+    <td>      <a href="#">     <i class="fas fa-trash-alt"></i></a></td>
+    <td><img src="   https://tse3.mm.bing.net/th?id=OIP.ACQ9u7945TK3TPGXF-vPswHaHa&pid=Api&P=0&w=161&h=161        " alt=""></td>
+    <td><h5>Handbag Fringilla
+
+    </h5></td>
+    <td><h5>$1500</h5></td>
+    <td><input class="w-25 pl-1" value="1" type="number"></td>
+    <td><h5>$1500</h5></td>
+  </tr>
+  <tr>
+    <td>      <a href="#">     <i class="fas fa-trash-alt"></i></a></td>
+    <td><img src="                     https://tse1.mm.bing.net/th?id=OIP.h4Wt5-DXwQOScs2tNmp1XgHaHa&pid=Api&P=0&w=167&h=167          " alt=""></td>
+    <td><h5>sneakers 
+
+    </h5></td>
+    <td><h5>$1500</h5></td>
+    <td><input class="w-25 pl-1" value="1" type="number"></td>
+    <td><h5>$1500</h5></td>
+  </tr>
+  <tr>
+    <td>      <a href="#">     <i class="fas fa-trash-alt"></i></a></td>
+    <td><img src="                      https://tse1.mm.bing.net/th?id=OIP.nRmbb57meOrGZM34CfjTgAHaHa&pid=Api&P=0&w=160&h=160                " alt=""></td>
+    <td><h5>Sport Boots
+
+    </h5></td>
+    <td><h5>$1500</h5></td>
+    <td><input class="w-25 pl-1" value="1" type="number"></td>
+    <td><h5>$1500</h5></td>
+  </tr>
+  
+ 
+</tbody>
+
+
+
+
+  </table>
+</section>
+
+
+<section id="cart-bottom" class="container">
+<div class="row">
+  <div class="coupon col-lg-6 col-md-6 col-12 mb-4">
+<div>
+  <h5>COUPON</h5>
+  <p>Enter your coupon code if you have one.
+
+  </p>
+  <input type="text " placeholder="coupon code">
+  <button>APPLY COUPON</button>
+</div>   
+
+  </div>
+
+  <div class="total col-lg-6 col-md-6 col-12 ">
+    <div>
+      <h5>CART TOTAL
+      </h5>
+      <div class="d-flex justify-content-between">
+        <h6>Subtotal</h6>
+        <p>$4500</p>
+      </div>
+
+
+      <div class="d-flex justify-content-between">
+        <h6>Shipping</h6>
+        <p>$500</p>
+      </div>
+      <hr class="second-hr">
+      <div class="d-flex justify-content-between">
+        <h6>Total</h6>
+        <p>$5000</p>
+      </div>
+
+
+      <button class="ml-auto">PROCEED TO CHECKOUT</button>
+    </div>   
+    
+      </div>
+      <hr class="second-hr">
+
+
+
+<div class="offset-xl-2 col-xl-8 col-lg-12 col-md-12 col-sm-12 padding">
+
+<div class="card">
+
+
+<div class="card-header p-4">
+
+<a href="#" class="pt-2 d-inline-block">BBBootsrap.com</a>
+<div class="float-right">
+  <h3 class="mb-0">Invoice  BBB09090</h3>
+  Date:28 January,2022
+
+</div>
+</div>
+
+<div class="card-body">
+  <div class="row mb-4">
+    <div class="col-sm-6">
+
+      <h5 class="mb-3">From:</h5>
+
+
+      <h3 class="text-dark mb-1">  Redstore   </h3>
+      <div>29, omr street </div>
+      <div>Sikenton, New Delhi, 110034</div>
+
+      <div>Email: contact@bbbootstrap.com</div>
+      <div>Phone:  +91 9898 455 455</div>
+
+
+
+</div>
+
+<div class="col-sm-6">
+
+
+
+  <h5 class="mb-3">To:</h5>
+
+
+  <h3 class="text-dark mb-1">  sanjay singh   </h3>
+  <div>2, teeru street </div>
+  <div>chandni, New Delhi, 110006</div>
+
+  <div>Email: contact@tuhni.com</div>
+  <div>Phone:  +91 9898 455 390</div>
+
+
+
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+  </div>
+
+
+<div class="table-responsive-sm">
+  <table class="table table-striped">
+
+   <thead>
+     <tr>
+        <th class="center">#</th>
+        <th >Item</th>
+        <th >Description</th>
+        <th  class="right">Price</th>
+        <th class="center">Qty</th>
+        <th class="right" >Total</th>
+
+
+
+     </tr>
+   </thead>
+<tbody>
+  <tr>
+
+    <td class="center">1</td>
+    <td class="left strong">              Handbag Fringilla         </td>
+    <td class="left">sneakers with sox </td>
+    <td class="right">         $1500    </td>
+    <td class="center">10</td>
+    <td class="right">$1500</td>
+
+
+
+
+  </tr>
+
+
+  <tr>
+
+    <td class="center">2</td>
+    <td class="left strong">              sneakers         </td>
+    <td class="left">sneakers without sox </td>
+    <td class="right">         $8000    </td>
+    <td class="center">10</td>
+    <td class="right">$8000</td>
+
+
+
+
+  </tr>
+
+
+
+
+  <tr>
+
+    <td class="center">3</td>
+    <td class="left strong">              Sport boots         </td>
+    <td class="left">sneakers without sox </td>
+    <td class="right">         $8000    </td>
+    <td class="center">10</td>
+    <td class="right">$8000</td>
+
+
+
+
+  </tr>
+
+
+
+
+
+
+
+
+</tbody>
+
+
+
+  </table>
+
+
+</div>
+
+
+
+
+<div class="row">
+  <div class="col-lg-4 col-sm-5 ml-auto">
+<table class="table table-clear">
+
+  <tbody >
+
+    <tr>
+      <td class="left">
+        <strong class="text-dark">Subtotal</strong>
+
+      </td>
+
+       <td class="right ">   $17500</td>
+
+
+
+    </tr>
+
+
+
+    <tr>
+      <td class="left">
+        <strong class="text-dark">Discount(20%)</strong>
+
+      </td>
+
+       <td class="right ">   $17450</td>
+
+
+
+    </tr>
+
+
+    <tr>
+      <td class="left">
+        <strong class="text-dark">Total</strong>
+
+      </td>
+
+       <td class="right ">   $17450</td>
+
+
+
+    </tr>
+
+
+
+
+
+
+
+
+
+  </tbody>
+
+
+
+
+
+</table>
+
+
+
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+</div>
+
+
+
+<div class="card-footer bg-white">
+  <p class="mb-0">BBBootsrap.com,  south block,  New Delhi</p>
+</div>
+
+
+
+
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<footer class="mt-5 py-5 ">
+  <div class="row container">
+    <div class="footer-one col-lg-3 col-md-6 col-12">
+      <img src="image/REDSTORE.jpg" alt="">
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing a perfect product
+         of this product </p>
+
+    </div>
+
+    <div class="footer-one col-lg-3 col-md-6 col-12">
+      <h5 pb-2 >Featured</h5>
+      <ul class="text-uppercase list-unstyled">
+        <li><a href="#">Men</a></li>
+        <li><a href="#">Women</a></li>
+        <li><a href="#">Boys        </a></li>
+        <li><a href="#">Girls       </a></li>
+        <li><a href="#">New Arrivals      </a></li>
+        <li><a href="#">Shoes         </a></li>
+        <li><a href="#">Clothes       </a></li>
+
+
+      </ul>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="footer-one col-lg-3 col-md-6 col-12">
+      <h5 pb-2 >Contact Us</h5>
+      <div>
+        <h6 class="text-uppercase">Address</h6>
+        <p>123 street Name, city, India</p>
+      </div>
+      <div>
+        <h6 class="text-uppercase">Phone</h6>
+        <p>  9329442178</p>
+      </div>
+
+      <div>
+        <h6 class="text-uppercase">Email</h6>
+        <p>  Mail@example.com</p>
+      </div>
+
+
+
+
+    </div>
+
+
+
+
+    <div class="footer-one col-lg-3 col-md-6 col-12">
+      <h5 pb-2 >Instagram</h5>
+      <ul class="text-uppercase list-unstyled">
+
+        <div class="row">
+          <img class="img-fluid  w-25 h-100 m-2"   src="image/ooooooooooout fit.jpg" alt="">
+          <img class="img-fluid  w-25 h-100 m-2"   src="image/outfit img.jpg" alt="">
+          <img class="img-fluid  w-25 h-100 m-2"   src="image/background images for home page.jpg" alt="">
+          <img class="img-fluid  w-25 h-100 m-2"   src="image/oddddddd'.jpg" alt="">
+          <img class="img-fluid  w-25 h-100 m-2"   src="image/joooooooooooooooo.jpg" alt="">
+        </div>
+
+      </ul>
+    </div>
+
+
+  </div>
+
+<div class="copyright mt-5">
+  <div class="row container mx-auto" >
+    <div class="col-lg-4 col-md-6 col-12 text-nowrap">
+      <img src="       https://tse4.mm.bing.net/th?id=OIP.2SHhpgAa8iurRNBMl24bZAHaEi&pid=Api&P=0&w=287&h=176     " alt="">
+    </div>
+
+    <div>
+    <p>                 Redstore ecommerce ⓒ 2021. All Rights  Reserved             </p>
+
+
+    <img src="               https://tse1.mm.bing.net/th?id=OIP.8wlFNYDIpS2sa8rT5FjYFAHaC9&pid=Api&P=0&w=461&h=184  " alt="">
+  </div>
+
+  </div>
+</div>
+
+
+
+
+
+
+</footer>
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.10.2/dist/umd/popper.min.js" integrity="sha384-7+zCNj/IqJ95wo16oMtfsKbZ9ccEh31eOz1HGyDuCQ6wgnyJNSYdrPa03rtR1zdB" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.min.js" integrity="sha384-QJHtvGhmr9XOIpI6YVutG+2QOK9T+ZnN4kzFN1RtK3zEFEIsxhlmWl5/YESvpZ13" crossorigin="anonymous"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+

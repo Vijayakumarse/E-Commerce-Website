@@ -1,0 +1,744 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300&family=Poppins:ital,wght@0,100;0,300;0,400;1,100&family=Roboto:wght@100&display=swap');
+* {
+    margin: 0%;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+
+}
+
+
+h1  {
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+h2  {
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+h3  {
+    font-size:1.4rem ;
+    font-weight: 800;
+}
+
+
+h4  {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+
+h5  {
+    font-size: 1rem;
+    font-weight: 400;
+    color: #1d1d1d;
+}
+
+button{
+    font-size: 0.8rem;
+    font-weight: 700;
+    outline: none;
+    border: none;
+    background-color: #1d1d1d;
+    color: aliceblue;
+    cursor: pointer;
+    padding: 13px 30px;
+    text-transform: uppercase;
+    transition: 00.3s;
+}
+
+
+button:hover{
+    background-color: #3a3833;
+}
+
+hr{
+    width: 30px;
+    height: 2px;
+    background-color: #fb774b;
+}
+
+.star{
+    padding: 10px 0;
+}
+
+
+.star i{
+font-size: 0.8rem;
+color:rgb(255, 225, 53);
+}
+
+
+
+
+
+
+h6  {
+    color: #8d8d8d;
+}
+
+.navbar {
+    font-size: 16px;
+    top: 0%;
+    left: 0%;
+    right: 27%;
+    
+}
+
+
+
+
+.navbar-light    .navbar-nav{
+
+
+}
+
+  .navbar-light    .navbar-nav   .nav-link{
+     padding: 0 20px;
+     color: black;
+     transition: 0.3s ease;
+ }
+
+ .navbar-light    .navbar-nav   .nav-link:hover,
+ .navbar i:hover,
+ .navbar-light    .navbar-nav   .nav-link.active
+ .navbar i .active{
+     color: coral;
+ }
+
+.navbar  i{
+    font-size: 1.2rem;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.3s ease;
+
+}
+
+
+#bar{
+    font-size: 1.5rem;
+    padding: 7px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.3s ease;
+    color: black;
+}
+
+
+#bar:hover
+#bar.active{
+    color: #fff;
+}
+
+@media only screen and (max-width:991px){
+    
+    body > nav > div > button:hover,
+    body > nav > div > button:focus{
+
+    background-color: coral;
+    }
+
+
+    body > nav > div > button:hover #bar,
+    body > nav > div > button:focus #bar   {
+
+        background-color: #fff;
+    }
+        #navbarSupportedContent > ul {
+            margin: 1rem;
+            justify-content: flex-end;
+            align-items: flex-end;
+            text-align: right;
+        }
+
+        #navbarSupportedContent > ul > li:nth-child(n) > a  {
+          padding: 10px 0;
+        }
+        
+
+
+}
+
+
+
+
+
+
+/*Mobile-Nav*/
+.navbar-light    .navbar-toggler{
+    border: none;
+    outline: none;
+}
+
+
+
+
+
+
+
+#home {
+    background-image: url( https://image.freepik.com/free-photo/shopping-concept-close-up-portrait-young-beautiful-attractive-redhair-girl-smiling-looking-camera-with-shopping-bag-blue-pastel-background-copy-space_1258-856.jpg    );
+    width: 70%;
+    height: 100vh;
+    background-size: cover;
+    background-position: top   center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+#home span{
+    color: coral;
+}
+
+#new  .one img{
+    width: 100%;
+    height: 100%;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+
+
+#new .one .details{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0%;
+    left: 0%;
+    transition: o.3s ease;
+}
+
+#new .one:hover .details{
+    cursor: pointer;
+    background-color: rgba(245, 178, 178, 0.7);
+}
+
+#new .one   .details button{
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 500;
+    color: #2a2a2a;
+    background: none;
+    text-transform: uppercase;
+    border-bottom: 1px solid #2a2a2a;
+    padding: 2.5px;
+    transform: translateY(70px);
+    transition: 0.3s ease;
+}
+
+
+#new .one   .details button:hover  {
+    color: #fff;
+    border-bottom: 1px solid #fff;
+}
+
+
+#new .one:nth-child(1),  .details{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: start;
+
+}
+
+/*products*/
+
+
+.product{
+    cursor: pointer;
+    margin-bottom: 2rem;
+} 
+
+.product img{
+    transition: 0.3s all;
+
+} 
+
+.product img{
+    transition: 0.3s all;
+
+} 
+
+
+.product:hover img{
+    opacity: 0.7;
+
+} 
+
+.product   .buy-btn       {
+    background: coral;
+    transform: translateY(20px);
+    opacity: 0;
+    transition: 0.3s all;
+}
+
+
+
+
+
+.product:hover .buy-btn{
+    
+    transform: translateY(0);
+    opacity: 1;
+    
+}
+
+
+#banner{
+
+background-image: url(     https://thumbs.dreamstime.com/b/photo-attractive-sales-manager-lady-hold-open-arm-novelty-product-low-shopping-price-look-side-empty-space-wear-knitted-201814326.jpg                  );
+width: 100%;
+height: 100vh;
+background-size: cover;
+background-position: top   center;
+background-repeat: no-repeat;
+background-attachment: fixed;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+}
+
+
+
+#banner button{
+    background-color: coral;
+
+}
+
+footer{
+    background-color: #222
+    ;
+}
+
+
+footer h5{
+    color: #8d8d8d;
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+
+
+
+footer li{
+    padding-bottom: 4px;
+}
+
+
+footer li a{
+font-size: 0.8rem;
+color: #999;
+  }   
+
+
+
+
+footer li a:hover{
+    color: #8d8d8d;
+}
+
+
+
+
+
+footer p{
+    color: #999;
+    font-size: 0.8rem;
+}
+
+
+/* blog*/
+
+
+
+#blog-container .post .post-img{
+    overflow: hidden;
+    cursor: pointer;
+}
+
+
+
+
+#blog-container .post img{
+    transition: 0.3s ease;
+}
+
+
+
+
+
+
+
+
+#blog-container .post:hover img{
+    transform: scale(1.3) rotate(-10deg);
+    opacity: 0.8;
+}
+
+
+
+#blog-container .post h3{
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+
+
+
+#blog-container .post:hover h3{
+    color: #fd8c66;
+}
+
+/*cart*/
+#cart-container {
+    overflow-x: auto;
+}
+
+
+
+
+#cart-container table{
+    border-collapse: collapse;
+    width: 100%;
+    table-layout: fixed;
+    white-space: nowrap;
+
+}
+
+
+
+#cart-container table thead{
+    font-weight: 700;
+}
+
+
+
+
+#cart-container table thead  td{
+    background-color: #fd8c66;
+    color: #ffffff;
+    border: none;
+    padding: 6px 0;
+}
+
+
+
+#cart-container table td{
+    border: 1px solid #b6b3b3;
+    text-align: center;
+}
+
+#cart-container table td:nth-child(1){
+    width: 100px;
+}
+
+
+
+#cart-container table td:nth-child(2),
+#cart-container table td:nth-child(3)  {
+
+    width: 200px;
+
+
+}
+
+
+
+
+
+
+#cart-container table td:nth-child(4),
+#cart-container table td:nth-child(5),
+#cart-container table td:nth-child(6) {
+
+    width: 170px;
+}
+
+
+
+#cart-container table tbody img{
+    width: 100px;
+    height: 80px;
+    object-fit: cover;
+}
+
+
+#cart-container table tbody  i{
+    color: #8d8d8d;
+}
+
+
+#cart-bottom .coupon>div,
+
+#cart-bottom .total>div         { 
+    border: 1px solid #b6b3b3;
+}
+
+#cart-bottom .coupon h5,
+#cart-bottom .total h5        {
+    background: #fd8c66;
+    color: #fff;
+    border: none;
+    padding: 6px 12px;
+    font-weight: 700;
+}
+  
+
+#cart-bottom .coupon p,
+#cart-bottom .coupon input{
+    padding: 0 12px;
+}
+
+
+#cart-bottom .coupon input {
+    height: 44px;
+}
+
+
+
+
+
+
+#cart-bottom .coupon input,
+#cart-bottom .coupon buttons      {
+          margin: 0 0 20px 12px
+}
+
+
+#cart-bottom .total div>div{
+    padding: 0 12px;
+}
+
+
+
+#cart-bottom .total h6{
+    color: #2a2a2a;
+}
+
+.second-hr{
+    background: #464645;
+    width: 100%;
+    height: 1px;
+}
+
+
+
+#cart-bottom .total div>button{
+    margin: 0 12px 0;
+    display: flex;
+    justify-content: flex-end;
+}
+
+
+#contactForm{
+    
+    
+    box-sizing: border-box;
+
+    font-family:'poppins', sans-serif;
+}
+
+.contact {
+    position: relative;
+    min-height: 100vh;
+    padding: 10px px;
+    display: flex;
+    justify-content: ;
+    align-items:;
+    flex-direction: column;
+    background-image: url(             https://tse2.mm.bing.net/th?id=OIP.GND5l7a1Nji9o-WiiRNkHgHaEo&pid=Api&P=0&w=306&h=191         );
+    background-size: cover;
+    
+
+}
+
+
+
+
+.card-header {
+    padding: 2rem !important;
+}
+
+
+
+.card{
+    margin-bottom: 30px;
+    border: none;
+    box-shadow: opx 1px 2px 1px           rgba(154, 154, 204, 0.22)       ;
+}
+
+
+
+.card-header{
+    background-color: #fff;
+    border-bottom: 1px solid #e6e6f2;
+
+}
+
+.content-section .h3 p {
+    float: left;
+    width: 20%;
+}
+
+.image-section{
+    
+    
+
+}
+
+
+
+
+.image-section img{
+    
+    width: 50%;
+height: auto;
+padding: 20px 40px;
+
+    
+}
+
+
+
+
+
+.content-section .content h3{
+    margin-top: 20px;
+    color: #5d5d5d;
+
+}
+
+
+
+..content-section .content p{
+    margin-top: 10px;
+    font-family: sans-serif;
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+.content-section .tittle .button{
+    background-color:
+    padding: 12px 20px;
+    text-decoration: none;
+    color: #fff;
+    font-size: 25px;
+    letter-spacing: 1.5px;
+
+}
+
+
+.content-section .social{
+    margin: 40px;
+
+
+}
+
+ .social {
+    color: red;
+    font-size: 30px;
+    padding: 0px 0px;
+}
+
+
+.form{
+    padding-top: 20%;
+    background-color:white;
+    
+}
+
+
+
+.form h1{
+    padding-left: 15%;
+    padding-top: 15px;
+
+}
+
+
+.signup-box h4{
+    padding-left: 15%;
+    
+}
+
+
+.form form{
+    text-align: center;
+    width: 300px;
+     margin-left: 100px;
+     margin-right: auto;
+     align-items: center;
+}
+
+.form  form label {
+    text-align: center;
+    
+    display: flex;
+    font-size: 18px;
+    margin-top: auto;
+    margin-bottom: auto;
+    
+}
+
+.form {
+    padding-left: 25%;
+}
+
+    .form p{
+        padding-left: 100px;
+    }
+
+}
+
+.form  form input{
+    width: 100%;
+    padding: 7px;
+    border: none;
+    border: 1px solid gray;
+    border-radius: 6px;
+    outline: none;
+}
+
+
+.form  form input [ type=["button" value="submit"] ]{
+    width: 320px;
+    height: 35px;
+    margin-top: 20px;
+    border: none;
+    background-color: #49c1a2;
+}
+
+
+.form p{
+    font-size: 15px;
+}
+
+
+.para-2{
+    
+    font-size: 15px;
+
+}
+
+
+.container-register     .p {
+color: white;     
+}
+
+
+
+.register-file{
+    padding-top: 15%;
+    color: aliceblue;
+}
